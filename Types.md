@@ -29,6 +29,11 @@ Arrays are lists of other data types.
 [42, 4.2, 'array', true, [42]]
 ```
 
-### Undefined
+### Null (null)
 
-This data type represents a null value.
+This data type represents a `null` value.
+
+```text
+if (foo == null):
+    log('foo is undefined')
+```
