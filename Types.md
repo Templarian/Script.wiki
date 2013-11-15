@@ -1,14 +1,14 @@
-There are five supported data types. Each mapping directly to a 
+There are five supported data types. Each mapping directly to a C# data type.
 
-### Integer
+### Integer (int)
 
 Integers are represented with a whole number. For example `42`.
 
-### Double
+### Double (double)
 
 Doubles contain a decimal place. For example `4.2`.
 
-### String
+### String (string)
 
 Strings are represented with single or double quotes.
 
@@ -17,13 +17,13 @@ Strings are represented with single or double quotes.
 'That\'s escaped'
 ```
 
-### Boolean
+### Boolean (bool)
 
 Booleans are represented as a `true` or `false`.
 
-### Array
+### Array (object[])
 
-Array maps to a `object[]` accepting any of the data types.
+Arrays are lists of other data types.
 
 ```text
 [42, 4.2, 'array', true, [42]]
