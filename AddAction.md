@@ -1,8 +1,19 @@
-To add a method that does not return a value.
+Add a method that does not return a value.
 
 ```
-AddAction(Method)
-AddAction<T1>(Method)
-AddAction<T1,T2>(Method)
-AddAction<T1,T2, ...>(Method)
+AddAction(name, method)
+AddAction<T1>(name, method)
+AddAction<T1,T2>(name, method)
+AddAction<T1,T2, ...>(name, method)
+```
+
+## Example
+
+```
+static void Main()
+{
+    var engine = new ScriptEngine();
+    engine.AddAction("log", Log);
+    Console.In.Read();
+}
 ```
