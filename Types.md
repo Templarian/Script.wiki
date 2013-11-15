@@ -12,7 +12,7 @@ Doubles contain a decimal place. For example `4.2`.
 
 Strings are represented with single or double quotes.
 
-```
+```text
 "Hello World!"
 'That\'s escaped'
 ```
@@ -25,8 +25,8 @@ Booleans are represented as a `true` or `false`.
 
 Array maps to a `object[]` accepting any of the data types.
 
-'''
+```text
 [42, 4.2, 'array', true, [42]]
-'''
+```
 
 ### Undefined
