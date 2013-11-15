@@ -7,7 +7,7 @@ AddAction<T1,T2>(name, method)
 AddAction<T1,T2, ...>(name, method)
 ```
 
-## Example
+### Example
 
 ```
 static void Main()
