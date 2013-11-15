@@ -9,4 +9,4 @@ Welcome to the Script documentation. This will step you through how to use Scrip
  * [Exception](Exception)
  * [Execute](Execute)
  * [Evaluate](Evaluate)
-* Console Application
+* [Console Application](console)
