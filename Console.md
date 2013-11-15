@@ -1,6 +1,6 @@
 If you want to build a basic console application for testing single line scripts.
 
-```
+```C#
 using Script;
 using System;
 
