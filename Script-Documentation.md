@@ -9,5 +9,5 @@ var engine = new ScriptEngine();
 AddAction gives you the ability to add methods that do not return a value.
 
 ```
-engine.AddAction<script>("log");
+engine.AddAction<string>("log");
 ```
