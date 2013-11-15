@@ -1,6 +1,6 @@
 Add a method that does not return a value.
 
-```
+```csharp
 AddAction(name, method)
 AddAction<T1>(name, method)
 AddAction<T1,T2>(name, method)
@@ -9,7 +9,7 @@ AddAction<T1,T2, ...>(name, method)
 
 ### Example
 
-```
+```csharp
 static void Main()
 {
     var engine = new ScriptEngine();
