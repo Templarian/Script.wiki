@@ -1,4 +1,4 @@
-Add a method that does not return a value.
+Add a method that does not return a value. Define parameter data types will be passed with a 
 
 ```csharp
 AddAction(name, method)
