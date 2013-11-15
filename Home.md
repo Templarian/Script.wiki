@@ -1,4 +1,4 @@
-Welcome to the Script documentation. This will step you through how to use Script.
+Welcome to the wiki for Script. From where you can learn more about the various aspects what is possible.
 
 * [[Script Documentation]]
 * [[ScriptEngine]]
