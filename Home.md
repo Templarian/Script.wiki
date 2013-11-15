@@ -8,5 +8,5 @@ Welcome to the Script documentation. This will step you through how to use Scrip
  * [AddClass](AddClass)
  * [Exception](Exception)
  * [Execute](Execute)
- * [Evaluate](Evaluate)
+ * [[Evaluate]]
 * [[Console Application|Console]]
