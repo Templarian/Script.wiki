@@ -22,3 +22,13 @@ static void Log(string message)
     Console.WriteLine(message);
 }
 ```
+
+### Related
+
+* [[ScriptEngine]]
+* [[AddFunction]]
+* [[AddCondition]]
+* [[AddClass]]
+* [[Exception]]
+* [[Execute]]
+* [[Evaluate]]
