@@ -4,4 +4,10 @@ A new instance of the scripting engine will contain no predefined data, so the f
 var engine = new ScriptEngine();
 ```
 
-Defining a method is a simple as 
+## Adding a Method
+
+AddAction gives you the ability to add methods that do not return a value.
+
+```
+engine.AddAction<script>("log");
+```
