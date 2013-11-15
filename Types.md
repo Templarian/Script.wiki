@@ -30,3 +30,5 @@ Arrays are lists of other data types.
 ```
 
 ### Undefined
+
+This data type represents a null value.
