@@ -6,7 +6,7 @@ var engine = new ScriptEngine();
 
 ## Adding a Method
 
-AddAction gives you the ability to add methods that do not return a value.
+[AddAction][AddAction] gives you the ability to add methods that do not return a value.
 
 ```
 engine.AddAction<string>("log");
