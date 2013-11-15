@@ -1,6 +1,11 @@
 Welcome to the wiki for Script. From here you can learn more about the various aspects what is possible.
 
+### Getting Started
+
 * [[Script Documentation]]
+
+### Library Reference
+
 * [[ScriptEngine]]
  * [[AddAction]]
  * [[AddFunction]]
@@ -9,4 +14,7 @@ Welcome to the wiki for Script. From here you can learn more about the various a
  * [[Exception]]
  * [[Execute]]
  * [[Evaluate]]
+
+### Examples
+
 * [[Console Application|Console]]
