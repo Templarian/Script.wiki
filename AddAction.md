@@ -13,7 +13,12 @@ AddAction<T1,T2, ...>(name, method)
 static void Main()
 {
     var engine = new ScriptEngine();
-    engine.AddAction("log", Log);
+    engine.AddAction<string>("log", Log);
+    engine.Evalute("log('Hello World!')");
     Console.In.Read();
+}
+static void Log(string message)
+{
+    Console.WriteLine(message);
 }
 ```
