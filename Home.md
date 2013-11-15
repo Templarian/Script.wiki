@@ -1,4 +1,4 @@
-Welcome to the wiki for Script. From where you can learn more about the various aspects what is possible.
+Welcome to the wiki for Script. From here you can learn more about the various aspects what is possible.
 
 * [[Script Documentation]]
 * [[ScriptEngine]]
