@@ -14,7 +14,7 @@ static void Main()
 {
     var engine = new ScriptEngine();
     engine.AddAction<string>("log", Log);
-    engine.Evalute("log('Hello World!')");
+    engine.Execute("log('Hello World!')");
     Console.In.Read();
 }
 static void Log(string message)
