@@ -1,10 +1,10 @@
 Add a method that returns a value.
 
 ```csharp
-AddAction(name, method)
-AddAction<T1>(name, method)
-AddAction<T1,T2>(name, method)
-AddAction<T1,T2, ...>(name, method)
+AddFunction<TResult>(name, method)
+AddFunction<TResult,T1>(name, method)
+AddFunction<TResult,T1,T2>(name, method)
+AddFunction<TResult,T1,T2, ...>(name, method)
 ```
 
 ### Example
