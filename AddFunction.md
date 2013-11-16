@@ -19,7 +19,7 @@ static void Main()
 }
 static string Foo(string input)
 {
-    return String.Format("Hello {}!", input);
+    return String.Format("Hello {0}!", input);
 }
 ```
 
