@@ -1,1 +1,2 @@
-Add a global or function to a namespace.
+Add a method that returns a value.
+
