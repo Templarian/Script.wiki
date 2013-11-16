@@ -1,0 +1,1 @@
+Add a global or function to a namespace.
