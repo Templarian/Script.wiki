@@ -34,6 +34,6 @@ static void Error(ScriptError error)
 * [[AddAction]]
 * [[AddFunction]]
 * [[AddCondition]]
-* [[Exception]]
 * [[AddClass]]
+* [[Exception]]
 * [[Evaluate]]
