@@ -6,7 +6,7 @@ Exception(ScriptError error)
 ```text
 ScriptError {
     string Message
-    string FunctionName
+    string MethodName
     int LineNumber
     int Position
 }
