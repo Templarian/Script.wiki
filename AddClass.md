@@ -15,7 +15,7 @@ static void Main()
     engine.Execute("Debug.log('Hello World!')");
     Console.ReadLine();
 }
-static string DebugLog(string input)
+static void DebugLog(string input)
 {
     Console.WriteLine(input);
 }
