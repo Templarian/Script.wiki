@@ -1,10 +1,10 @@
-Add a method that returns either a true or false value.
+Add a method that returns a boolean value.
 
 ```csharp
-AddCondition<BoolResult>(name, method)
-AddCondition<BoolResult,T1>(name, method)
-AddCondition<BoolResult,T1,T2>(name, method)
-AddCondition<BoolResult,T1,T2, ...>(name, method)
+AddCondition(name, method)
+AddCondition<T1>(name, method)
+AddCondition<T1,T2>(name, method)
+AddCondition<T1,T2, ...>(name, method)
 ```
 
 ### Example
@@ -14,11 +14,16 @@ static void Main()
 {
     var engine = new ScriptEngine();
     engine.AddFunction<string, string>("log", Foo);
-    Console.WriteLine(engine.Evaluate<string>("foo('Hello World!')"));
+    engine.AddCondition<int>("isGreaterThan10", IsGreaterThan10);
     var script = new StringBuilder();
-    script.AppendLine('');
-    engine.Execute('awesome');
+    script.AppendLine("if (isGreaterThan10(20)):");
+    script.AppendLine("    log('Done')");
+    engine.Execute(script.ToString());
     Console.ReadLine();
+}
+static bool IsGreaterThan10(int input)
+{
+    return input > 10;
 }
 static string Foo(string input)
 {
