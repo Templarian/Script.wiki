@@ -1,7 +1,14 @@
-Add a class namespace.
+Handle any errors that arise inside of the ScriptEngine instance.
 
 ```csharp
 Exception(ScriptError error)
+
+ScriptError {
+    string Message
+    string FunctionName
+    int LineNumber
+    int Position
+}
 ```
 
 ### Example
