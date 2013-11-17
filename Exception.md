@@ -2,7 +2,8 @@ Handle any errors that arise inside of the ScriptEngine instance.
 
 ```csharp
 Exception(ScriptError error)
-
+```
+```text
 ScriptError {
     string Message
     string FunctionName
