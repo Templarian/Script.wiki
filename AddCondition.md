@@ -25,9 +25,9 @@ static bool IsGreaterThan10(int input)
 {
     return input > 10;
 }
-static string Foo(string input)
+static void Log(string input)
 {
-    return String.Format("Hello {0}!", input);
+    Console.WriteLine("Hello {0}!", input);
 }
 ```
 
