@@ -20,3 +20,4 @@ Welcome to the wiki for Script. From here you can learn more about the various a
 ### Examples
 
 * [[Console Application|Console]]
+* [[Event]]
