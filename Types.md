@@ -1,4 +1,4 @@
-There are five supported data types. Each mapping directly to a C# data type.
+There are five supported data types and `null`. Each mapping directly to a C# data type.
 
 ### Integer (int)
 
