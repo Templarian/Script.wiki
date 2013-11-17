@@ -14,6 +14,8 @@ Welcome to the wiki for Script. From here you can learn more about the various a
  * [[Exception]]
  * [[Execute]]
  * [[Evaluate]]
+ * [[Process]]
+ * [[Trigger]]
 
 ### Examples
 
