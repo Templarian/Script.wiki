@@ -1,0 +1,32 @@
+Add a class namespace.
+
+```csharp
+AddClass(name)
+```
+
+### Example
+
+```csharp
+static void Main()
+{
+    var engine = new ScriptEngine();
+    var debug = engine.AddClass("debug");
+    debug.AddFunction<string>("log", DebugLog);
+    engine.Execute("Debug.log('Hello World!')");
+    Console.ReadLine();
+}
+static string DebugLog(string input)
+{
+    Console.WriteLine(input);
+}
+```
+
+### Related
+
+* [[ScriptEngine]]
+* [[AddAction]]
+* [[AddFunction]]
+* [[AddCondition]]
+* [[Exception]]
+* [[Execute]]
+* [[Evaluate]]
