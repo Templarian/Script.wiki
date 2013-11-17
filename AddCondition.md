@@ -13,7 +13,7 @@ AddCondition<T1,T2, ...>(name, method)
 static void Main()
 {
     var engine = new ScriptEngine();
-    engine.AddFunction<string, string>("log", Foo);
+    engine.AddFunction<string, string>("log", Log);
     engine.AddCondition<int>("isGreaterThan10", IsGreaterThan10);
     var script = new StringBuilder();
     script.AppendLine("if (isGreaterThan10(20)):");
