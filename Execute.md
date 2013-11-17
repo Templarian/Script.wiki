@@ -37,3 +37,5 @@ static void Error(ScriptError error)
 * [[AddClass]]
 * [[Exception]]
 * [[Evaluate]]
+* [[Process]]
+* [[Trigger]]
