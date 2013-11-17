@@ -3,6 +3,7 @@ Welcome to the wiki for Script. From here you can learn more about the various a
 ### Getting Started
 
 * [[Script Documentation]]
+* [[Data Types|Types]]
 
 ### Library Reference
 
