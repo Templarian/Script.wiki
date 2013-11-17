@@ -19,7 +19,7 @@ static void Main()
 {
     var engine = new ScriptEngine();
     engine.Exception(Error);
-    engine.Execute("log('Hello World!')");
+    engine.Execute("log('Hello World!')"); // log is not defined
     Console.ReadLine();
 }
 static void Error(ScriptError error)
