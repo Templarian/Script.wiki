@@ -10,13 +10,13 @@ Evaluate<TResult>(string script)
 static void Main()
 {
     var engine = new ScriptEngine();
-    engine.AddFunction<int, int, int>("add", Add);
-    Console.WriteLine(engine.Evaluate<int>("add(1, 2)"));
+    engine.AddFunction<int, int, int>("combine", Combine);
+    Console.WriteLine(engine.Evaluate<int>("combine('hello', 'world')"));
     Console.ReadLine();
 }
 static int Add(int val1, int val2)
 {
-    return val1 + val2;
+    return string.Format("{0} {1} !", val1, val2);
 }
 ```
 
