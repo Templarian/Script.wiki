@@ -11,7 +11,7 @@ static void Main()
 {
     var engine = new ScriptEngine();
     engine.AddFunction<int, int, int>("combine", Combine);
-    Console.WriteLine(engine.Evaluate<int>("combine('hello', 'world')"));
+    Console.WriteLine(engine.Evaluate<string>("combine('hello', 'world')"));
     Console.ReadLine();
 }
 static int Combine(int val1, int val2)
