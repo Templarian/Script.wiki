@@ -5,7 +5,15 @@ This is a document of random thoughts that will be incorporated into version 2.0
 Ability to define methods that can be used later in scripts.
 
 ```text
-text
+type name(type parameter, ...):
+    ...
+```
+
+Example...
+
+```text
+void foo(string message):
+    log(message)
 ```
 
 ### `include` keyword
