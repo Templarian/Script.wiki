@@ -19,6 +19,7 @@ All the basic operators are listed below.
 <   Less Than            false = (20 < 10)
 >=  Greater Than Equal    true = (20 >= 10)
 <=  Less Than Equal      false = (20 <= 10)
+!   Negate Boolean        true = !false
 ```
 
 ### Data Types
@@ -27,4 +28,18 @@ Some operators work better with other operators.
 
 #### Integer
 
-Supports the operators.
+Supports all operators.
+
+#### Double
+
+Supports all operators
+
+#### Boolean
+
+Only the negate `!` is allowed.
+
+#### Array
+
+Arrays support operators.
+
+#### 
