@@ -1,6 +1,7 @@
 All the basic operators are listed below.
 
-###
+### Arithmetic Operators
+
 ```text
 +   Addition           30 = 20 + 10
 -   Subtraction        10 = 20 - 10
@@ -9,7 +10,13 @@ All the basic operators are listed below.
 %   Modulus             0 = 20 % 10
 ```
 
+### Comparison Operators
+
 ```text
-==  Equal to        false = (20 == 10)
-!=  Not equal to     true = (20 != 10)
+==  Equal to             false = (20 == 10)
+!=  Not equal to          true = (20 != 10)
+>   Greater Than          true = (20 > 10)
+<   Less Than             true = (20 < 10)
+>=  Greater Than Equal    true = (20 >= 10)
+<=  Less Than Equal      false = (20 <= 10)
 ```
