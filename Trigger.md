@@ -1,7 +1,7 @@
-Trigger code that has previously been [[Process]]ed.
+Trigger code that has been passed into the [[Process]] method.
 
 ```csharp
-Process(string script)
+Trigger(string eventName)
 ```
 
 ### Example
