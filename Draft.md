@@ -21,6 +21,15 @@ void foo(string message):
 The `include` keyword allows external files to be imported.
 
 ```text
-# Any path can be passed.
+# Any string can be passed. This is handled by the engine.
 include 'file.txt'
+```
+
+```csharp
+engine.Include(Include)
+
+static string Include(string input)
+{
+    return System.IO.File.ReadAllText(input);
+}
 ```
