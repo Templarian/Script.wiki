@@ -20,3 +20,11 @@ All the basic operators are listed below.
 >=  Greater Than Equal    true = (20 >= 10)
 <=  Less Than Equal      false = (20 <= 10)
 ```
+
+### Data Types
+
+Some operators work better with other operators.
+
+#### Integer
+
+Supports the operators.
