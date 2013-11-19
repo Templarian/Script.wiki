@@ -54,4 +54,4 @@ Only the negate `!` is allowed.
 
 #### Array
 
-Arrays support operators.
+Arrays support a few operators. Ex: `[1,2] = [1] + [2]`
