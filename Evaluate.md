@@ -14,7 +14,7 @@ static void Main()
     Console.WriteLine(engine.Evaluate<int>("combine('hello', 'world')"));
     Console.ReadLine();
 }
-static int Add(int val1, int val2)
+static int Combine(int val1, int val2)
 {
     return string.Format("{0} {1} !", val1, val2);
 }
