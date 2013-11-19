@@ -4,6 +4,7 @@ Welcome to the wiki for Script. From here you can learn more about the various a
 
 * [[Script Documentation]]
 * [[Data Types|Types]]
+* [[Operators]]
 
 ### Library Reference
 
