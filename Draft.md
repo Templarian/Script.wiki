@@ -16,10 +16,11 @@ void foo(string message):
     log(message)
 ```
 
-### `include` keyword
+### Include keyword
 
-The include keyword allows external files to be imported.
+The `include` keyword allows external files to be imported.
 
 ```text
-Awesome
+# Any path can be passed.
+include 'file.txt'
 ```
