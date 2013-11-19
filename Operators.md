@@ -1,6 +1,6 @@
 All the basic operators are listed below.
 
-### Arithmetic Operators
+#### Arithmetic Operators
 
 ```text
 +   Addition           30 = 20 + 10
@@ -10,7 +10,7 @@ All the basic operators are listed below.
 %   Modulus             0 = 20 % 10
 ```
 
-### Comparison Operators
+#### Comparison Operators
 
 ```text
 ==  Equal to             false = (20 == 10)
@@ -22,7 +22,7 @@ All the basic operators are listed below.
 !   Negate Boolean        true = !false
 ```
 
-### Assign Operators
+#### Assign Operators
 
 ```text
 =   Set value
