@@ -21,7 +21,7 @@ void foo(string message):
 The `include` keyword allows external files to be imported.
 
 ```text
-# Any string can be passed. This is handled by the engine.
+# Any string can be passed. This is handled by the user.
 include 'file.txt'
 ```
 
