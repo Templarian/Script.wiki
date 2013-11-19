@@ -16,7 +16,7 @@ All the basic operators are listed below.
 ==  Equal to             false = (20 == 10)
 !=  Not equal to          true = (20 != 10)
 >   Greater Than          true = (20 > 10)
-<   Less Than             true = (20 < 10)
+<   Less Than            false = (20 < 10)
 >=  Greater Than Equal    true = (20 >= 10)
 <=  Less Than Equal      false = (20 <= 10)
 ```
