@@ -22,9 +22,19 @@ All the basic operators are listed below.
 !   Negate Boolean        true = !false
 ```
 
+### Assign Operators
+
+```text
+=   Set value
++=  Add to current value
+-=  Subtract from current value
+*=  Multiply by current value
+/=  Divide by current value
+```
+
 ### Data Types
 
-Some operators work better with other operators.
+Some operators only work with certain data types. Invalid use will cause an exception.
 
 #### Integer
 
@@ -34,6 +44,10 @@ Supports all operators.
 
 Supports all operators
 
+#### String
+
+Supports the `+` operator.
+
 #### Boolean
 
 Only the negate `!` is allowed.
@@ -41,5 +55,3 @@ Only the negate `!` is allowed.
 #### Array
 
 Arrays support operators.
-
-#### 
