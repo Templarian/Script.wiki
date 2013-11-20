@@ -22,7 +22,9 @@ Welcome to the wiki for Script. From here you can learn more about the various a
 ### Examples
 
 * [[Console Application|Console]]
-* [[Event|Script-event]]
+* [[Script event|Script-event]]
+* [[Script for|Script-for]]
+* [[Script foreach|Script-foreach]]
 
 ### V2.0 (Work in Progress)
 
