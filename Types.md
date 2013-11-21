@@ -29,6 +29,10 @@ string bar = 'That\'s escaped'
 
 Booleans are represented as a `true` or `false`.
 
+```text
+bool foo = true
+```
+
 ### List<Type> (List<Type>)
 
 Arrays are lists of other data types.
