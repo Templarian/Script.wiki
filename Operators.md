@@ -54,6 +54,6 @@ Supports the `+` operator.
 
 Only the negate `!` is allowed.
 
-#### Array
+#### List
 
-Arrays do not support any operators.
+Lists do not support any operators.
