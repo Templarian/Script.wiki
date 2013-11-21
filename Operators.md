@@ -8,6 +8,8 @@ All the basic operators are listed below.
 *   Multiplication    200 = 20 * 10
 /   Division            2 = 20 / 10
 %   Modulus             0 = 20 % 10
+++  Increment               i++
+--  Decrement               i--
 ```
 
 #### Comparison Operators
