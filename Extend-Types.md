@@ -1,5 +1,11 @@
 While scripts contain basic methods you can add your own or overwrite built in methods.
 
+```csharp
+engine.Extend<ReturnT>(ScriptTypes extendType, string methodName, Func<ReturnT> method)
+engine.Extend<ReturnT, T1>(ScriptTypes extendType, string methodName, Func<ReturnT, T1> method)
+engine.Extend<ReturnT, T1, T2>(ScriptTypes extendType, string methodName, Func<ReturnT, T1, T2> method)
+engine.Extend<ReturnT, T1, T2, ...>(ScriptTypes extendType, string methodName, Func<ReturnT, T1, T2, ...> method)
+```
 A common example is a method to join a list of string types.
 
 ```csharp
