@@ -44,7 +44,7 @@ string[] foo = ['foo', 'bar']
 bool[] foo = [true, false]
 ```
 
-Lists contains several helpful methods.
+The list types contain several helpful methods.
 
 ```text
 int[] list = [1, 2]    # [1, 2]
