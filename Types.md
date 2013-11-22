@@ -1,6 +1,6 @@
 There are five supported data types and `null`. Each mapping directly to a C# data type.
 
-### Integer (int)
+### Integer (`int`)
 
 Integers are represented with a whole number. For example `42`.
 
@@ -8,7 +8,7 @@ Integers are represented with a whole number. For example `42`.
 int foo = 42
 ```
 
-### Double (double)
+### Double (`double`)
 
 Doubles contain a decimal place. For example `4.2`.
 
@@ -16,7 +16,7 @@ Doubles contain a decimal place. For example `4.2`.
 double foo = 4.2
 ```
 
-### String (string)
+### String (`string`)
 
 Strings are represented with single or double quotes.
 
@@ -25,7 +25,7 @@ string foo = "Hello World!"
 string bar = 'That\'s escaped'
 ```
 
-### Boolean (bool)
+### Boolean (`bool`)
 
 Booleans are represented as a `true` or `false`.
 
@@ -33,7 +33,7 @@ Booleans are represented as a `true` or `false`.
 bool foo = true
 ```
 
-### List (List<Type>)
+### List (`List<Type>`)
 
 Lists are represented as `type[]`. All values contained must be of the same data type.
 
@@ -54,7 +54,7 @@ list.contains(3)       # false
 list.count()           # 2
 ```
 
-### Null (null)
+### Null (`null`)
 
 This data type represents a `null` value.
 
