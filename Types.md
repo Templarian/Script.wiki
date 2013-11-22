@@ -38,10 +38,10 @@ bool foo = true
 Arrays are lists of other data types.
 
 ```text
-list<int> foo = [1, 2, 3]
-list<double> foo = [1.0, 2.0, 3.0]
-list<string> foo = ['foo', 'bar']
-list<bool> foo = [true, false]
+int[] foo = [1, 2, 3]
+double[] foo = [1.0, 2.0, 3.0]
+string[] foo = ['foo', 'bar']
+bool[] foo = [true, false]
 ```
 
 ### Null (null)
