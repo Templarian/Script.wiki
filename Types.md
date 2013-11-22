@@ -33,15 +33,25 @@ Booleans are represented as a `true` or `false`.
 bool foo = true
 ```
 
-### List<Type> (List<Type>)
+### List (List<Type>)
 
-Arrays are lists of other data types.
+Lists are represented as `type[]`. All values contained must be of the same data type.
 
 ```text
 int[] foo = [1, 2, 3]
 double[] foo = [1.0, 2.0, 3.0]
 string[] foo = ['foo', 'bar']
 bool[] foo = [true, false]
+```
+
+Lists contains several helpful methods.
+
+```text
+int[] list = [1, 2]    # [1, 2]
+list.add(3)            # [1, 2, 3]
+list.remove(3)         # [1, 2]
+list.contains(3)       # false
+list.count()           # 2
 ```
 
 ### Null (null)
