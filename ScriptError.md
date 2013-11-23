@@ -1,4 +1,4 @@
-The `ScriptError` contains definitions to various information that is needed when a syntax issue is found.
+The `ScriptError` contains information that is needed when a syntax issue is found.
 
 ```text
 string Message
