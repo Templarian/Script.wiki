@@ -11,7 +11,8 @@ The script
 
 ```csharp
 engine.Exception(Error);
-
+```
+```csharp
 static void Error(ScriptError error)
 {
     // Handle exception.
