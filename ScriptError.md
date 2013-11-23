@@ -6,3 +6,14 @@ string MethodName
 int LineNumber
 int Position
 ```
+
+The script
+
+```csharp
+engine.Exception(Error);
+
+static void Error(ScriptError error)
+{
+    // Handle exception.
+}
+```
