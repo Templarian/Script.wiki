@@ -7,7 +7,7 @@ int LineNumber
 int Position
 ```
 
-The only place `ScriptError` is used is during a exception.
+The only place `ScriptError` is used is during an exception.
 
 ```csharp
 engine.Exception(Error);
