@@ -19,6 +19,7 @@ Welcome to the wiki for Script. From here you can learn more about the various a
  * [[Process]]
  * [[Trigger]]
 * [[ScriptTypes]]
+* [[ScriptError]]
 
 ### Examples
 
