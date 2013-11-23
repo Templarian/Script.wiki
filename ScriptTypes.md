@@ -1,4 +1,4 @@
-The `ScriptTypes` enum contains definitions for the 9 different [[data types|Types]].
+The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
 ```charp
 Integer        int
