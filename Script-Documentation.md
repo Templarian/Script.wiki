@@ -1,4 +1,4 @@
-A new instance of the scripting engine will contain no predefined data, so the first steps are to define a method.
+A new instance of the scripting engine is created as shown below. This will contain no predefined data, so any functionality including logging will need to be handled by your code.
 
 ```csharp
 var engine = new ScriptEngine();
