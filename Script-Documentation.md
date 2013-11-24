@@ -18,3 +18,18 @@ static void Log(string message)
     Console.WriteLine(message);
 }
 ```
+
+### Handling Exceptions
+
+It is very common for scripts to contain errors, so displaying these on the front end will allow for quicker debugging.
+
+```csharp
+engine.Exception(Error);
+```
+```csharp
+static void Error(ScriptError error)
+{
+    Console.WriteLine(error.Message);
+}
+```
+
