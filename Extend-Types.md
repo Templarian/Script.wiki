@@ -10,7 +10,8 @@ A common example is a method to join a list of string types.
 
 ```csharp
 engine.Extend<string, string>(ScriptTypes.ListString, "join", ListStringJoin);
-
+```
+```csharp
 static string ListStringJoin(List<string> list, string separator = "")
 {
     return string.Join(separator, list.ToArray());
