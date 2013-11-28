@@ -4,7 +4,7 @@ The keyword `event` allows you to segment a script into sections that can be cal
 
 ```text
 log('This will not be called.')
-event name:
+event name
     log('Hello World!')
 ```
 
