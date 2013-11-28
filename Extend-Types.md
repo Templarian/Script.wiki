@@ -6,6 +6,9 @@ engine.Extend<ReturnT, T1>(ScriptTypes extendType, string methodName, Func<Retur
 engine.Extend<ReturnT, T1, T2>(ScriptTypes extendType, string methodName, Func<ReturnT, T1, T2> method)
 engine.Extend<ReturnT, T1, T2, ...>(ScriptTypes extendType, string methodName, Func<ReturnT, T1, T2, ...> method)
 ```
+
+### Code
+
 A common example is a method to join a list of string types.
 
 ```csharp
@@ -17,6 +20,8 @@ static string ListStringJoin(List<string> list, string separator = "")
     return string.Join(separator, list.ToArray());
 }
 ```
+
+### Example
 
 ```text
 string[] list = ['Hello', 'world', '!']  # Create List
