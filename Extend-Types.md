@@ -7,7 +7,7 @@ engine.Extend<ReturnT, T1, T2>(ScriptTypes extendType, string methodName, Func<R
 engine.Extend<ReturnT, T1, T2, ...>(ScriptTypes extendType, string methodName, Func<ReturnT, T1, T2, ...> method)
 ```
 
-### Code
+## Code
 
 A common example is a method to join a list of string types.
 
