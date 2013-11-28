@@ -20,7 +20,7 @@ else
     log('foo is still false') # This line will be called
 ```
 
-### `if` / `else` / 'elseif' Example
+### `if` / `else` / `elseif` Example
 
 ```text
 bool foo = false
