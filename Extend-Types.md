@@ -9,7 +9,7 @@ engine.Extend<ReturnT, T1, T2, ...>(ScriptTypes extendType, string methodName, F
 
 ## Code
 
-A common example is a method to join a list of strings.
+A common example is a method to join a list of strings with a delimited character.
 
 ```csharp
 engine.Extend<string, string>(ScriptTypes.ListString, "join", ListStringJoin);
