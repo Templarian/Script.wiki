@@ -14,6 +14,9 @@ Example...
 ```text
 void foo(string message):
     log(message)
+
+string excitement(string text):
+    return text + '!'
 ```
 
 ### Include keyword
