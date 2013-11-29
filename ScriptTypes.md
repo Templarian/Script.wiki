@@ -13,4 +13,4 @@ ListEmpty                      []
 Null                           null
 ```
 
-**Note:** The `ListEmpty` property is only possible when passing anonymous empty lists. Ex: `foo([])`.
+**Note:** `ListEmpty` is only possible when passing anonymous empty lists. Ex: `foo([])`.
