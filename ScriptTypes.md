@@ -18,6 +18,9 @@ Null                           null
 static void addPerson(string name, int[] items) { }
 static void addPerson(string name, string[] friends) { }
 ```
+
+The script below will match both methods.
+
 ```text
 addPerson('John', [])  # 'John' Null
 ```
