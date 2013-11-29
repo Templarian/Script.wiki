@@ -19,7 +19,7 @@ static void addPerson(string name, int[] items) { }
 static void addPerson(string name, string[] friends) { }
 ```
 
-The script below will throw an error "Could not determine overload, please pass an explicit type on Line 1 Column 18"
+The script below will throw an error _"Could not determine overload, please pass an explicit type on Line 1 Column 18"_
 
 ```text
 addPerson('John', [])  # 'John' Null
