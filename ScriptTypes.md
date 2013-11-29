@@ -9,8 +9,15 @@ ListInteger    int[]           [4, 2]
 ListDouble     double[]        [4.2, 5.2]
 ListString     string[]        ['text', "text"]
 ListBoolean    bool[]          [true, false]
-ListEmpty                      []
 Null                           null
 ```
 
-**Note:** `ListEmpty` is only possible when passing anonymous empty lists. Ex: `foo([])`.
+**Note:** Anonymous lists with no items are considered `null` when interpreted. This may affect overloaded methods.
+
+```csharp
+static void addPerson(string name, int[] items) { }
+static void addPerson(string name, string[] friends) { }
+```
+```text
+addPerson('John', [])  # 'John' Null
+```
