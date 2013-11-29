@@ -15,7 +15,7 @@ if (foo)      # foo is true so execute below
 bool foo = false
 
 if (foo)
-    log('foo is false')       # This will be skipped
+    log('foo is true')        # This will be skipped
 else
     log('foo is still false') # This line will be called
 ```
@@ -26,9 +26,9 @@ else
 bool foo = false
 
 if (foo)
-    log('foo is false')       # This will be skipped
+    log('foo is true')        # This will be skipped
 elseif (foo)
-    log('foo is false')       # This will be skipped
+    log('foo is true')        # This will be skipped
 else
     log('foo is still false') # This line will be called
 ```
