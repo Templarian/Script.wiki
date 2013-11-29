@@ -1,13 +1,14 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
 ```charp
-Integer        int
-Double         double
-String         string
-Boolean        bool
-ListInteger    int[]
-ListDouble     double[]
-ListString     string[]
-ListBoolean    bool[]
-Null           null
+Integer        int             42
+Double         double          4.2
+String         string          'text'
+Boolean        bool            true
+ListInteger    int[]           [4, 2]
+ListDouble     double[]        [4.2, 5.2]
+ListString     string[]        ['text', "text"]
+ListBoolean    bool[]          [true, false]
+ListEmpty                      []
+Null                           null
 ```
