@@ -22,5 +22,12 @@ static void addPerson(string name, string[] friends) { }
 The script below will throw an error _"Could not determine overload, please pass an explicit type on Line 1 Column 18"_
 
 ```text
-addPerson('John', [])  # 'John' Null
+addPerson('John', [])  # 'John', Null
+```
+
+Ideally you would not overload a script in this way, but to solve while keeping the overload define the property explicitly.
+
+```text
+int[] items = []
+addPerson('John', items)  # 'John', []
 ```
