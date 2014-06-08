@@ -31,9 +31,17 @@ static void Log(string input)
 }
 ```
 
+Input
+
 ```text
 if (isGreaterThan10(20)):
     log('Done')
+```
+
+Output
+
+```text
+Done
 ```
 
 ### Related
