@@ -31,6 +31,11 @@ static void Log(string input)
 }
 ```
 
+```text
+if (isGreaterThan10(20)):
+    log('Done')
+```
+
 ### Related
 
 * [[ScriptEngine]]
