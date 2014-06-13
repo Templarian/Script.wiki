@@ -16,7 +16,7 @@ The `ScriptTypes` enum contains definitions for the different [[data types|Types
 **Note:** Anonymous lists with no items are considered `null` when interpreted. This may affect overloaded methods.
 
 ```text
-var exampleList = [] // Maps to List enum.
+int[] exampleList = [] // Maps to List enum.
 ```
 
 ```csharp
