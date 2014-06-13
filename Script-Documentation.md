@@ -9,7 +9,7 @@ var engine = new ScriptEngine();
 [AddAction](AddAction) gives you the ability to add methods that do not return a value. A very common example is the log method.
 
 ```csharp
-engine.AddAction<string>("log", LOG);
+engine.AddAction<string>("log", Log);
 ```
 
 ```csharp
