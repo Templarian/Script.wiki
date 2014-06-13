@@ -11,7 +11,7 @@ The `ScriptTypes` enum contains definitions for the different [[data types|Types
 | ListDouble    | `double[]`    | [4.2, 5.2]          |
 | ListString    | `string[]`    | ['text', "text"]    |
 | ListBoolean   | `bool[]`      | [true, false]       |
-| Null                          | null                |
+| Null          |               | null                |
 
 **Note:** Anonymous lists with no items are considered `null` when interpreted. This may affect overloaded methods.
 
