@@ -15,6 +15,10 @@ The `ScriptTypes` enum contains definitions for the different [[data types|Types
 
 **Note:** Anonymous lists with no items are considered `null` when interpreted. This may affect overloaded methods.
 
+```text
+var exampleList = [] // Anonymous
+```
+
 ```csharp
 static void addPerson(string name, int[] items) { }
 static void addPerson(string name, string[] friends) { }
