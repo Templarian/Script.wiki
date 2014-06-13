@@ -44,7 +44,7 @@ string[] foo = string['foo', 'bar']
 bool[] foo = bool[true, false]
 ```
 
-The list types contain several helpful methods.
+The list types contain several helpful methods. You can even extend types with additional methods [read more](Extend-Types)).
 
 ```text
 var list = int[1, 2]   # [1, 2]
