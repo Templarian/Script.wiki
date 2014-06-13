@@ -26,7 +26,7 @@ static void addPerson(string name, string[] friends) { } // Matched
 
 ## Formatting for Readability
 
-Arrays can be defined in the function definitions or passed in with a variable.
+Arrays can be defined in the function call or passed in with a variable.
 
 ```text
 addPerson('Joe Smith', string[
