@@ -1,7 +1,7 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -------------------:|
+| Tables        | Are           | Cool                |
+| ------------- |---------------| --------------------|
 | Integer       | `int`         | 42                  |
 | Double        | `double`      | 4.2                 |
 | String        | `string`      | 'text'              |
