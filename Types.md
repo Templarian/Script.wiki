@@ -47,7 +47,7 @@ bool[] foo = bool[true, false]
 The list types contain several helpful methods.
 
 ```text
-var list = int[1, 2]    # [1, 2]
+var list = int[1, 2]   # [1, 2]
 list.add(3)            # [1, 2, 3]
 list.remove(3)         # [1, 2]
 list.contains(3)       # false
