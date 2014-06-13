@@ -1,6 +1,6 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
-| Tables        | Are           | Cool                |
+| Enum          | Script        | Value               |
 | ------------- |---------------| --------------------|
 | Integer       | `int`         | 42                  |
 | Double        | `double`      | 4.2                 |
