@@ -1,16 +1,17 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
-```charp
-Integer        int             42
-Double         double          4.2
-String         string          'text'
-Boolean        bool            true
-ListInteger    int[]           [4, 2]
-ListDouble     double[]        [4.2, 5.2]
-ListString     string[]        ['text', "text"]
-ListBoolean    bool[]          [true, false]
-Null                           null
-```
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -------------------:|
+| Integer       | `int`         | 42                  |
+| Double        | `double`      | 4.2                 |
+| String        | `string`      | 'text'              |
+| Boolean       | `bool`        | true                |
+| List          | `var`         | []                  |
+| ListInteger   | `int[]`       | [4, 2]              |
+| ListDouble    | `double[]`    | [4.2, 5.2]          |
+| ListString    | `string[]`    | ['text', "text"]    |
+| ListBoolean   | `bool[]`      | [true, false]       |
+| Null                          | null                |
 
 **Note:** Anonymous lists with no items are considered `null` when interpreted. This may affect overloaded methods.
 
