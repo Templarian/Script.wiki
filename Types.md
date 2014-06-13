@@ -63,7 +63,7 @@ if (foo == null):
     log('foo is undefined')
 ```
 
-### `var` Keyword
+### Using the `var` Keyword
 
 The var keyword allows you define variables without typing out the full data type. This syntax is considered to be more readable.
 
