@@ -1,38 +1,42 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
-| Enum          | Script        | Value               |
-| ------------- |---------------| --------------------|
-| Integer       | `int`         | 42                  |
-| Double        | `double`      | 4.2                 |
-| String        | `string`      | 'text'              |
-| Boolean       | `bool`        | true                |
-| List          | `var`         | []                  |
-| ListInteger   | `int[]`       | [4, 2]              |
-| ListDouble    | `double[]`    | [4.2, 5.2]          |
-| ListString    | `string[]`    | ['foo', "bar"]    |
-| ListBoolean   | `bool[]`      | [true, false]       |
-| Null          |               | null                |
+| Enum          | Script        | Value                |
+| ------------- |---------------| ---------------------|
+| Integer       | `int`         | 42                   |
+| Double        | `double`      | 4.2                  |
+| String        | `string`      | 'text'               |
+| Boolean       | `bool`        | true                 |
+| ListInteger   | `int[]`       | int[4, 2]            |
+| ListDouble    | `double[]`    | double[4.2, 5.2]     |
+| ListString    | `string[]`    | string['foo', "bar"] |
+| ListBoolean   | `bool[]`      | bool[true, false]    |
+| Null          |               | null                 |
 
-**Note:** Anonymous lists with no items are considered `null` when interpreted. This may affect overloaded methods.
+**Note:** Using var with a null default (`var foo = null`) will map to the last defined overload.
 
 ```text
-int[] exampleList = [] // Maps to List enum.
+addPerson('Joe Smith', null)
 ```
 
 ```csharp
-static void addPerson(string name, int[] items) { }
-static void addPerson(string name, string[] friends) { }
+static void addPerson(string name) { }
+static void addPerson(string name, int[] friendIds) { }
+static void addPerson(string name, string[] friends) { } // Matched
 ```
 
-The script below will throw an error _"Could not determine overload, please pass an explicit type on Line 1 Column 18"_
+## Formatting for Readability
+
+Arrays can be defined in the function definitions or passed in with a variable.
 
 ```text
-addPerson('John', [])  # 'John', Null
-```
-
-Ideally you would not overload a script in this way, but to solve while keeping the overload define the property explicitly.
-
-```text
-int[] items = []
-addPerson('John', items)  # 'John', []
+addPerson('Joe Smith', string[
+    'John Smith',
+    'Robert'
+])
+// vs
+var friends = string[
+    'John Smith',
+    'Robert'
+]
+addPerson('Joe Smith', friends)
 ```
