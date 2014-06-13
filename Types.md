@@ -38,16 +38,16 @@ bool foo = true
 Lists are represented as `type[]`. All values contained must be of the same data type.
 
 ```text
-int[] foo = [1, 2, 3]
-double[] foo = [1.0, 2.0, 3.0]
-string[] foo = ['foo', 'bar']
-bool[] foo = [true, false]
+int[] foo = int[1, 2, 3]
+double[] foo = double[1.0, 2.0, 3.0]
+string[] foo = string['foo', 'bar']
+bool[] foo = bool[true, false]
 ```
 
 The list types contain several helpful methods.
 
 ```text
-int[] list = [1, 2]    # [1, 2]
+var list = int[1, 2]    # [1, 2]
 list.add(3)            # [1, 2, 3]
 list.remove(3)         # [1, 2]
 list.contains(3)       # false
@@ -61,4 +61,19 @@ This data type represents a `null` value.
 ```text
 if (foo == null):
     log('foo is undefined')
+```
+
+### `var` Keyword
+
+The var keyword allows you define variables without typing out the full data type. This syntax is considered to be more readable.
+
+```text
+var foo = 1 // Integer
+var foo = 1.0 // Double
+var foo = 'Hello World!' // String
+var foo = true // Boolean
+var foo = int[1, 2, 3] // Integer Array
+var foo = double[1.0, 2.0, 3.0] // Double Array
+var foo = string['foo', 'bar'] // String Array
+var foo = bool[true, false] // Boolean Array
 ```
