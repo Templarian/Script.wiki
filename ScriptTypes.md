@@ -9,7 +9,7 @@ The `ScriptTypes` enum contains definitions for the different [[data types|Types
 | List          | `var`         | []                  |
 | ListInteger   | `int[]`       | [4, 2]              |
 | ListDouble    | `double[]`    | [4.2, 5.2]          |
-| ListString    | `string[]`    | ['text', "text"]    |
+| ListString    | `string[]`    | ['foo', "bar"]    |
 | ListBoolean   | `bool[]`      | [true, false]       |
 | Null          |               | null                |
 
