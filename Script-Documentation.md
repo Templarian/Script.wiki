@@ -6,6 +6,10 @@ var engine = new ScriptEngine();
 
 ## Adding a Method
 
+There are 3 different types of methods that can be added. These are `Action`, `Function`, and `Condition`.
+
+### Action
+
 [AddAction](AddAction) gives you the ability to add methods that do not return a value. A very common example is the log method.
 
 ```csharp
@@ -17,6 +21,27 @@ static void Log(string message)
 {
     Console.WriteLine(message);
 }
+```
+
+### Function
+
+Functions work like a `action`, but they must return a value.
+
+```csharp
+engine.AddFunction<string, double>("formatCurrency", FormatCurrency);
+```
+
+### Condition
+
+Condition is simply a `Function` with the assumption that it will be a `boolean` return type.
+
+## Adding a Property
+
+Properties are static values.
+
+```csharp
+var math = engine.AddClass("Math");
+math.AddProperty<double>("pie", 3.14159);
 ```
 
 ### Handling Exceptions
