@@ -3,8 +3,8 @@ Add a method that returns a boolean value.
 ```csharp
 AddCondition(name, method)
 AddCondition<T1>(name, method)
-AddCondition<T1,T2>(name, method)
-AddCondition<T1,T2, ...>(name, method)
+AddCondition<T1, T2>(name, method)
+AddCondition<T1, T2, ...>(name, method)
 ```
 
 ### Example
