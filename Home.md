@@ -25,7 +25,6 @@ Welcome to the wiki for Script. From here you can learn more about the various a
 ### Examples
 
 * [[Console Application|Console]]
-* [[Extend Data Types|Extend-Types]]
 * [[Script if|Script-if]]
 * [[Script event|Script-event]]
 * [[Script for|Script-for]]
