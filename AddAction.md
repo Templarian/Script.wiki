@@ -3,8 +3,8 @@ Add a method that does not return a value. Define parameter data types will be p
 ```csharp
 AddAction(name, method)
 AddAction<T1>(name, method)
-AddAction<T1,T2>(name, method)
-AddAction<T1,T2, ...>(name, method)
+AddAction<T1, T2>(name, method)
+AddAction<T1, T2, ...>(name, method)
 ```
 
 ### Example
