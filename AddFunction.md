@@ -3,7 +3,7 @@ Add a method that returns a value.
 ```csharp
 AddFunction<TResult>(name, method)
 AddFunction<T1, TResult>(name, method)
-AddFunction<T1, T2, TResult,T1,T2>(name, method)
+AddFunction<T1, T2, TResult>(name, method)
 AddFunction<T1, T2, ..., TResult>(name, method)
 ```
 
