@@ -26,5 +26,5 @@ static string ListStringJoin(List<string> list, string separator = ",")
 ```text
 string[] list = ['Hello', 'world', '!']  # Create List
 string combined = list.join(' ')         # join list
-log(combined)                            # Hello world!
+log(combined)                            # Hello world !
 ```
