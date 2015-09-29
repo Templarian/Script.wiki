@@ -12,10 +12,10 @@ engine.Extend<ReturnT, T1, T2, ...>(ScriptTypes extendType, string methodName, F
 A common example is a method to join a list of strings with a delimited character.
 
 ```csharp
-engine.Extend<string, string>(ScriptTypes.ListString, "join", ListStringJoin);
+engine.Extend<List<string>, string, string>("join", ListStringJoin);
 ```
 ```csharp
-static string ListStringJoin(List<string> list, string separator = "")
+static string ListStringJoin(List<string> list, string separator = ",")
 {
     return string.Join(separator, list.ToArray());
 }
