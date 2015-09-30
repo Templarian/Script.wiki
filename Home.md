@@ -12,6 +12,7 @@ Welcome to the wiki for Script. From here you can learn more about the various a
  * [[AddAction]]
  * [[AddFunction]]
  * [[AddCondition]]
+ * [[AddProperty]]
  * [[AddClass]]
  * [[TypeAction]]
  * [[TypeFunction]]
