@@ -39,7 +39,7 @@ Welcome to the wiki for Script. From here you can learn more about the various a
 
 ### Unit Testing
 
-* [[Unit Testing Getting Started|Unit Test]]
+* [[Unit Testing Getting Started|Unit-Test]]
 
 ### V2.0 (Work in Progress)
 
