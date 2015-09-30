@@ -4,7 +4,7 @@ An instance of `ScriptEngine` is the starting point for any new script.
 var engine = new ScriptEngine();
 ```
 
-**Note:** A new `ScriptEngine` instance has no [[Classes|AddClass]], [[Actions|AddAction]], [[Functions|AddFunction]], [[AddProperty|Properties]], or type features. It only contains the base [[data types|Types]] and [[operator|Operators]].
+**Note:** A new `ScriptEngine` instance has no [[Classes|AddClass]], [[Actions|AddAction]], [[Functions|AddFunction]], [[Properties|AddProperty]], or type features. It only contains the base [[data types|Types]] and [[operator|Operators]].
 
 ### Related
 
