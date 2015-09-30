@@ -40,7 +40,7 @@ engine.AddCondition<string>("isString", IsString);
 engine.AddFunction<bool, string>("isString", IsString); // Equivalent to the above
 ```
 
-## Adding a Property
+### Adding a Property
 
 Properties are static values.
 
