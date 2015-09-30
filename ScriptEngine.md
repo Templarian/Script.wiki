@@ -1,8 +1,10 @@
-An instance of `ScriptEngine` is required for use with Script.
+An instance of `ScriptEngine` is the starting point for any new script.
 
-```
+```text
 var engine = new ScriptEngine();
 ```
+
+**Note:** A new `ScriptEngine` instance has no Classes, Actions, Functions, Properties, or type features. It only contains the base [data types|Types] and operator supported features.
 
 ### Related
 
