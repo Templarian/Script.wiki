@@ -38,10 +38,14 @@ bool foo = true
 Lists are represented as `type[]`. All values contained must be of the same data type.
 
 ```text
-int[] foo = int[1, 2, 3]
-double[] foo = double[1.0, 2.0, 3.0]
-string[] foo = string['foo', 'bar']
-bool[] foo = bool[true, false]
+int[] foo = [1, 2, 3]
+double[] foo = [1.0, 2.0, 3.0]
+string[] foo = ['foo', 'bar']
+bool[] foo = [true, false]
+var foo = []                    # exception: ambiguous data type
+var foo = int([])               # correct casting
+bar([])                         # exception: ambiguous data type
+bar(int([]))                    # always cast empty arrays
 ```
 
 The list types contain several helpful methods. You can even extend types with additional [[methods|TypeFunction]].
@@ -74,14 +78,8 @@ var foo = 'Hello World!' # String
 var foo = true           # Boolean
 var foo = 42             # int 42
 int foo = 4.2            # exception: invalid double assigned to int
-var foo = null           # null
+var foo = null           # exception: ambiguous data type
 null foo = null          # exception: null is not a valid data type
-var foo = [1, 2, 3]      # int[1, 2, 3]
-var foo = []             # exception: ambiguous data type
-var foo = int([])        # int[]
-int foo = []             # int[]
-bar([])                  # exception: ambiguous data type
-bar(int([]))             # Always cast empty arrays
 ```
 
 ## Casting
