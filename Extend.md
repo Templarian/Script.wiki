@@ -1,4 +1,4 @@
-While scripts contain basic methods you can add your own or overwrite built in methods.
+Scripts often needs ways to easily work with the [[Data Types]]. ExtendFunction allows for a period(`.`) to quickly access a function that can return a new value. This value can even return a different data type.
 
 ```csharp
 engine.Extend<InputT, ReturnT>(ScriptTypes extendType, string methodName, Func<InputT, ReturnT> method)
@@ -28,3 +28,7 @@ string[] list = ['Hello', 'world', '!']  # Create List
 string combined = list.join(' ')         # join list
 log(combined)                            # Hello world !
 ```
+
+# Related
+
+ * [[ExtendProperty]]
