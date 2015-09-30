@@ -82,3 +82,12 @@ var foo = int([])        # int[]
 int foo = []             # int[]
 bar([])                  # exception: ambiguous data type
 bar(int([]))             # Always cast empty arrays
+```
+
+## Casting
+
+Below is a conversion chart with examples. Invalid casting results in an exception for lists and null for `int`, `double`, `string`, and `bool`. 
+
+| Data Type      | Code        |
+|----------------|-------------|
+| string->int    | `int('4')`  |
