@@ -1,4 +1,4 @@
-Scripts often needs ways to easily work with the [[Data Types|DataTypes]]. ExtendFunction allows for a period(`.`) to quickly access a function that can return a new value. This value can even return a different data type.
+Scripts often needs ways to easily work with the [[Data Types|Types]]. ExtendFunction allows for a period(`.`) to quickly access a function that can return a new value. This value can even return a different data type.
 
 ```csharp
 engine.Extend<InputT, ReturnT>(ScriptTypes extendType, string methodName, Func<InputT, ReturnT> method)
