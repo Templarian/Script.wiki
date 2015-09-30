@@ -31,5 +31,6 @@ log(combined)                            # Hello world !
 
 # Related
 
- * [[TypeProperty]]
+ * [[TypeAction]]
  * [[TypeCondition]]
+ * [[TypeProperty]]
