@@ -1,16 +1,16 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
-| Enum          | Script        | Value                |
-| ------------- |---------------| ---------------------|
-| Integer       | `int`         | 42                   |
-| Double        | `double`      | 4.2                  |
-| String        | `string`      | 'text'               |
-| Boolean       | `bool`        | true                 |
-| ListInteger   | `int[]`       | int[4, 2]            |
-| ListDouble    | `double[]`    | double[4.2, 5.2]     |
-| ListString    | `string[]`    | string['foo', "bar"] |
-| ListBoolean   | `bool[]`      | bool[true, false]    |
-| Null          |               | null                 |
+| Enum          | Script        | Value                | C# Type        |
+|-------------- |---------------|----------------------|----------------|
+| Integer       | `int`         | 42                   | `int`          |
+| Double        | `double`      | 4.2                  | `double`       |
+| String        | `string`      | 'text'               | `string`       |
+| Boolean       | `bool`        | true                 | `bool`         |
+| ListInteger   | `int[]`       | int[4, 2]            | `List<int>`    |
+| ListDouble    | `double[]`    | double[4.2, 5.2]     | `List<double>` |
+| ListString    | `string[]`    | string['foo', "bar"] | `List<string>` |
+| ListBoolean   | `bool[]`      | bool[true, false]    | `List<bool>`   |
+| Null          |               | null                 | `null`         |
 
 **Note:** Using var with a null default (`var foo = null`) will map to the last defined overload.
 
