@@ -34,6 +34,14 @@ All the basic operators are listed below.
 /=  Divide by current value
 ```
 
+#### Shorthand If Statement
+
+```text
+bool ? trueCondition : falseCondition
+int foo = true ? 10 : 20
+# foo = 10
+```
+
 ### Data Types
 
 Some operators only work with certain data types. Invalid use will cause an exception.
