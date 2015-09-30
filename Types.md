@@ -68,12 +68,17 @@ if (foo == null):
 The var keyword allows you define variables without typing out the full data type. This syntax is considered to be more readable.
 
 ```text
-var foo = 1 // Integer
-var foo = 1.0 // Double
-var foo = 'Hello World!' // String
-var foo = true // Boolean
-var foo = int[1, 2, 3] // Integer Array
-var foo = double[1.0, 2.0, 3.0] // Double Array
-var foo = string['foo', 'bar'] // String Array
-var foo = bool[true, false] // Boolean Array
-```
+var foo = 1              # Integer
+var foo = 1.0            # Double
+var foo = 'Hello World!' # String
+var foo = true           # Boolean
+var foo = 42             # int 42
+int foo = 4.2            # exception: invalid double assigned to int
+var foo = null           # null
+null foo = null          # exception: null is not a valid data type
+var foo = [1, 2, 3]      # int[1, 2, 3]
+var foo = []             # exception: ambiguous data type
+var foo = int([])        # int[]
+int foo = []             # int[]
+bar([])                  # exception: ambiguous data type
+bar(int([]))             # Always cast empty arrays
