@@ -9,7 +9,7 @@ var foo = /^regex$/i # match regex
 ```csharp
 engine.AddCondition<string, Regex>("match", StringConditionMatch);
 
-public bool StringConditionMatch(string value, Regex regex) {
+static bool StringConditionMatch(string value, Regex regex) {
     return regex.Match(value).Success;
 }
 ```
