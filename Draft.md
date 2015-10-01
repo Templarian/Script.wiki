@@ -1,5 +1,18 @@
 This is a document of random thoughts that will be incorporated into version 2.0.
 
+## 2.1 Regex
+
+```text
+var foo = /^regex$/i # match regex
+```
+
+```csharp
+engine.AddCondition<string, Regex>("match", StringConditionMatch);
+
+public bool StringConditionMatch(string value, Regex regex) {
+    return regex.Match(value).Success;
+}
+```
 ## Defining Custom Class
 
 ```text
