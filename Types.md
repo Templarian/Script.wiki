@@ -51,7 +51,7 @@ bar(int([]))                    # always cast empty arrays
 
 Without extending the list types with [[methods|TypeFunction]] there are no methods for interacting with a list outside of [casting](#casting) between data types.
 
-Examples of comment methods are shown in the example below.
+Examples of commen methods are shown in the examples below.
 
 ```text
 var list = int[1, 2]   # [1, 2]
