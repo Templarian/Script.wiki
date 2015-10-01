@@ -35,7 +35,7 @@ bool foo = true
 
 ### List (`List<Type>`)
 
-Lists are represented as `type[]`. All values contained must be of the same data type.
+Lists are represented as `type[]` and start with an index of 0. All values contained must be of the same data type. 
 
 ```text
 int[] foo = [1, 2, 3]
@@ -48,14 +48,16 @@ bar([])                         # exception: ambiguous data type
 bar(int([]))                    # always cast empty arrays
 ```
 
-The list types contain several helpful methods. You can even extend types with additional [[methods|TypeFunction]].
+Without extending the list types with [[methods|TypeFunction]] there are no methods for interacting with a list outside of [casting](#casting) between data types.
+
+Examples of comment methods are shown in the example below.
 
 ```text
 var list = int[1, 2]   # [1, 2]
 list.add(3)            # [1, 2, 3]
 list.remove(3)         # [1, 2]
 list.contains(3)       # false
-list.count()           # 2
+list.length            # 2
 ```
 
 ### Null (`null`)
@@ -94,7 +96,14 @@ Below is a conversion chart with examples. Invalid casting results in an excepti
 | int->double    | `double(4)`    | 4.0     |                         |
 | string->double | `double('4')`  | 4.0     |                         |
 | bool->double   | `double(true)` | 1.0     |                         |
-| int->string    | `string(4)` |     |                         |
-| double->string | `string(4.2)`      |                         |
-| bool->string   |      |     |                         |
-| double | |      |                         |
+| int->string    | `string(4)`    | '4'     |                         |
+| double->string | `string(4.00)` | '4.0'   |                         |
+| bool->string   | `string(true)` | 'true'  |                         |
+| int->double    | `double(4)`    | 4.0     |                         |
+| string->double | `double('4')`  | 4.0     |                         |
+| bool->double   | `double(true)` | 1.0     |                         |
+
+
+For lists casting is very important when assigning empty arrays where the data type can not be assumed from the first index.
+
+
