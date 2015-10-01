@@ -1,20 +1,22 @@
 This is a document of random thoughts that will be incorporated into version 2.0.
 
-## Instance a Custom Class
-
-```text
-var foo = new Foo()
-foo.custom()
-```
-
 ## Defining Custom Class
 
 ```text
 class Foo
+    void Foo(int default)
+        this.test = default
     int test = 0
     int custom()
         this.test = this.test++
         return this.test
+```
+
+## Instance a Custom Class
+
+```text
+var foo = new Foo(2)
+foo.custom() # 3
 ```
 
 ### Define Methods and Properties
