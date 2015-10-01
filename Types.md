@@ -44,6 +44,7 @@ string[] foo = ['foo', 'bar']
 bool[] foo = [true, false]
 var foo = []                    # exception: ambiguous data type
 var foo = int([])               # correct casting
+int[] foo = []                  # also correct
 bar([])                         # exception: ambiguous data type
 bar(int([]))                    # always cast empty arrays
 ```
