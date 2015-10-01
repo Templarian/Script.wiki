@@ -105,7 +105,7 @@ Below is a conversion chart with examples. Invalid casting results in nulls for 
 | bool->double   | `double(true)` | 1.0     |                              |
 | int->bool      | `bool(1)`      | true    |                              |
 | string->bool   | `bool('true')` | true    | '1' or '0' is equal to null  |
-| double->bool   | `bool(true)`   | true    |                              |
+| double->bool   | `bool(1.0)`    | true    |                              |
 
 For lists casting is very important when assigning empty arrays where the data type can not be assumed from the first index. Casting a lists converts every value.
 
