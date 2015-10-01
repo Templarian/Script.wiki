@@ -24,9 +24,9 @@ static string ListStringSortAscending(List<string> list)
 ### Example
 
 ```text
-string[] list = ['Hello', 'world', '!']  # Create List
-string combined = list.join(' ')         # join list
-log(combined)                            # Hello world !
+string[] list = ['c', 'a', 'b']  # Create List
+list.sortAcending()              # join list
+log(combined)                    # Hello world !
 ```
 
 # Related
