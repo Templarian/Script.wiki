@@ -86,9 +86,15 @@ null foo = null          # exception: null is not a valid data type
 
 Below is a conversion chart with examples. Invalid casting results in an exception for lists and null for `int`, `double`, `string`, and `bool`. 
 
-| Data Type      | Code        | Result  | Notes                   |
-|----------------|-------------|---------|-------------------------|
-| string->int    | `int('4')`  | 4       |                         |
-| int->int       | `int(4)`    | 4       |                         |
-| double->int    | `int(4.2)`  | 4       | Math.Round()            |
-| bool->int      | `int(true)` | 1       | true = 1, false = 0     |
+| Data Type      | Code           | Result  | Notes                   |
+|----------------|----------------|---------|-------------------------|
+| string->int    | `int('4')`     | 4       |                         |
+| double->int    | `int(4.2)`     | 4       | Math.Round()            |
+| bool->int      | `int(true)`    | 1       | true = 1, false = 0     |
+| int->double    | `double(4)`    | 4.0     |                         |
+| string->double | `double('4')`  | 4.0     |                         |
+| bool->double   | `double(true)` | 1.0     |                         |
+| int->string    | `string(4)` |     |                         |
+| double->string | `string(4.2)`      |                         |
+| bool->string   |      |     |                         |
+| double | |      |                         |
