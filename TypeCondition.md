@@ -1,23 +1,23 @@
-Scripts may often need a way to easily work with a [[Data Type's|Types]] value. Extend allows for a period(`.`) to quickly access a action that not return a value.
+Scripts may often need a way to easily work with a [[Data Type's|Types]] value. `TypeCondition` allows for a period(`.`) to quickly access a condition on a value.
 
 ```csharp
-engine.TypeAction<InputT>(ScriptTypes extendType, string methodName, Action<InputT> method)
-engine.TypeAction<InputT, T1>(ScriptTypes extendType, string methodName, Action<InputT, T1> method)
-engine.TypeAction<InputT, T1, T2>(ScriptTypes extendType, string methodName, Action<InputT, T1, T2> method)
-engine.TypeAction<InputT, T1, T2, ...>(ScriptTypes extendType, string methodName, Action<InputT, T1, T2, ...> method)
+engine.TypeCondition<InputT>(ScriptTypes extendType, string methodName, Action<InputT> method)
+engine.TypeCondition<InputT, T1>(ScriptTypes extendType, string methodName, Action<InputT, T1> method)
+engine.TypeCondition<InputT, T1, T2>(ScriptTypes extendType, string methodName, Action<InputT, T1, T2> method)
+engine.TypeCondition<InputT, T1, T2, ...>(ScriptTypes extendType, string methodName, Action<InputT, T1, T2, ...> method)
 ```
 
 ## Code
 
-A common example is a method to sort a list ascending.
+A common example is a method to see if a value is in a list.
 
 ```csharp
-engine.TypeAction<List<string>, string, string>("sortAscending", ListStringSortAscending);
+engine.TypeCondition<List<int>, int>("contains", ListStringContains);
 ```
 ```csharp
-static string ListStringSortAscending(List<string> list)
+static string ListStringContains(List<string> list, int value)
 {
-    list.Sort();
+    return list.Contains(value);
 }
 ```
 
