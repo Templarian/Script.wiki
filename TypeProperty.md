@@ -7,6 +7,6 @@ TypeProperty<InputT, ReturnT>(string propertyName, Func<InputT, ReturnT> method)
 
 ## Related
 
-[[TypeAction]]
-[[TypeFunction]]
-[[TypeCondition]]
+ * [[TypeAction]]
+ * [[TypeFunction]]
+ * [[TypeCondition]]
