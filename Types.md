@@ -66,6 +66,15 @@ if (foo == null):
     log('foo is undefined')
 ```
 
+### Regex (`/example/`)
+
+Regex is used when matching parts of strings or parsing values out of strings.
+
+```text
+regex r = /world/;
+'hello world!'.match(r) # true
+```
+
 ### Using the `var` Keyword
 
 The var keyword allows you define variables without typing out the full data type. This syntax is considered to be more readable.
