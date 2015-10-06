@@ -31,10 +31,6 @@ static void addPerson(string name, string[] friends) { } // Matched
 
 The `null` value represents the absence of data.
 
-### Regex (`/example/`)
-
-Regex is used when matching parts of strings or parsing values out of strings.
-
 ## Formatting for Readability
 
 Arrays can be defined in the function call or passed in with a variable.
