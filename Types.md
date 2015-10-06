@@ -61,10 +61,6 @@ list.contains(3)       # false
 list.length            # 2
 ```
 
-### Null (`null`)
-
-This data type represents a `null` value.
-
 ```text
 if (foo == null):
     log('foo is undefined')
