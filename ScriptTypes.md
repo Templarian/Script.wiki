@@ -14,6 +14,8 @@ The `ScriptTypes` enum contains definitions for the different [[data types|Types
 
 **Note:** Using lists must always have a data type. [[Read More|Types]]
 
+### Overloads
+
 ```text
 addPerson('Joe Smith', null)
 ```
@@ -24,17 +26,25 @@ static void addPerson(string name, int[] friendIds) { }
 static void addPerson(string name, string[] friends) { } // Matched
 ```
 
+### Null (`null`)
+
+The `null` value represents the absence of data.
+
+### Regex (`/example/`)
+
+Regex is used when matching parts of strings or parsing values out of strings.
+
 ## Formatting for Readability
 
 Arrays can be defined in the function call or passed in with a variable.
 
 ```text
-addPerson('Joe Smith', string[
+addPerson('Joe Smith', [
     'John Smith',
     'Robert'
 ])
 // vs
-var friends = string[
+var friends = [
     'John Smith',
     'Robert'
 ]
