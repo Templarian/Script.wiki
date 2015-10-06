@@ -1,6 +1,6 @@
 The `ScriptTypes` enum contains definitions for the different [[data types|Types]].
 
-| Enum          | Script        | Value Example        | C# Type        |
+| Enum          | Type          | Value Example        | C# Type        |
 |-------------- |---------------|----------------------|----------------|
 | Integer       | `int`         | 42                   | `int`          |
 | Double        | `double`      | 4.2                  | `double`       |
@@ -10,7 +10,8 @@ The `ScriptTypes` enum contains definitions for the different [[data types|Types
 | ListDouble    | `double[]`    | double[4.2, 5.2]     | `List<double>` |
 | ListString    | `string[]`    | string['foo', "bar"] | `List<string>` |
 | ListBoolean   | `bool[]`      | bool[true, false]    | `List<bool>`   |
-| Null          | `null`        | null                 | `null`         |
+| Null          | n/a           | null                 | `null`         |
+| Regex         | `regex`       | /example/            | `Regex`        |
 
 **Note:** Using lists must always have a data type. [[Read More|Types]]
 
