@@ -119,4 +119,4 @@ var foo = int([])              # int list
 var foo = int(['1', '2', 'A']) # [1, 2, null]
 ```
 
-Casting a `regex` data type results in an script exception.
+Casting a `regex` data type results in a script exception.
