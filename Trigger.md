@@ -2,6 +2,8 @@ Trigger code that has been passed into the [[Process]] method.
 
 ```csharp
 Trigger(string eventName)
+Trigger(string eventName, object arg1)
+Trigger(string eventName, object arg1, object arg2, ...)
 ```
 
 ### Example
