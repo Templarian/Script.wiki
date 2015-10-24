@@ -8,6 +8,8 @@ Trigger(string eventName, object arg1, object arg2, ...)
 
 ### Example
 
+An example where trigger is called with no arguments.
+
 ```csharp
 static void Main()
 {
@@ -24,6 +26,12 @@ static void Log(string input)
 {
     Console.WriteLine(input);
 }
+```
+
+Trigger can also pass any data type it wants into an event.
+
+```
+engine.Trigger("name", 10);
 ```
 
 ### Related
