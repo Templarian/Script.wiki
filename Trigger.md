@@ -14,7 +14,7 @@ static void Main()
     var engine = new ScriptEngine();
     engine.AddAction<string>("log", Log);
     var script = new StringBuilder();
-    script.AppendLine("event name:");
+    script.AppendLine("event name");
     script.AppendLine("    log('Triggered Event')");
     engine.Process(script.ToString());
     engine.Trigger("name");
