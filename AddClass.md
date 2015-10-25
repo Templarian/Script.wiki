@@ -1,4 +1,4 @@
-Add a class namespace.
+Classes in Script are simply ways to organize groups of methods.
 
 ```csharp
 AddClass(name)
