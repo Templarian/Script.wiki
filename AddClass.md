@@ -10,7 +10,7 @@ AddClass(name)
 static void Main()
 {
     var engine = new ScriptEngine();
-    var debug = engine.AddClass("Debug");
+    var debug = engine.AddClass("Debug");       // Debug.
     debug.AddFunction<string>("log", DebugLog); // Debug.log('Hello World!')
     engine.Execute("Debug.log('Hello World!')");
     Console.ReadLine();
