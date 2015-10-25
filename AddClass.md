@@ -11,7 +11,7 @@ static void Main()
 {
     var engine = new ScriptEngine();
     var debug = engine.AddClass("Debug");
-    debug.AddFunction<string>("log", DebugLog);
+    debug.AddFunction<string>("log", DebugLog); // Debug.log('Hello World!')
     engine.Execute("Debug.log('Hello World!')");
     Console.ReadLine();
 }
