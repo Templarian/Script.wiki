@@ -27,6 +27,7 @@ static void DebugLog(string input)
 * [[AddAction]]
 * [[AddFunction]]
 * [[AddCondition]]
+* [[AddProperty]]
 * [[Exception]]
 * [[Execute]]
 * [[Evaluate]]
