@@ -75,6 +75,12 @@ regex r = /world/;
 'hello world!'.match(r) # true
 ```
 
+| Flag | Description |
+|------|-------------|
+| i | case insensitive |
+| m | multiline |
+| s | singleline |
+
 ### Using the `var` Keyword
 
 The var keyword allows you define variables without typing out the full data type. This syntax is considered to be more readable.
