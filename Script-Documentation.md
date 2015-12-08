@@ -10,7 +10,7 @@ There are 3 different types of methods that can be added. These are `Action`, `F
 
 ### Action
 
-[AddAction](AddAction) gives you the ability to add methods that do not return a value. A very common example is the log method.
+[[Actions|AddAction]] give the ability to add methods that do not return a value. A very common example is the log method.
 
 ```csharp
 engine.AddAction<string>("log", Log);
@@ -25,7 +25,7 @@ static void Log(string message)
 
 ### Function
 
-Functions work like a `action`, but they must return a value.
+[[Functions|AddFunction]] work like a `action`, but they must return a value.
 
 ```csharp
 engine.AddFunction<string, double>("formatCurrency", FormatCurrency);
@@ -33,7 +33,7 @@ engine.AddFunction<string, double>("formatCurrency", FormatCurrency);
 
 ### Condition
 
-Condition is simply a `Function` with the assumption that it will be a `boolean` return type.
+[[Condition|AddCondition]] is simply a `Function` with the assumption that it will be a `boolean` return type.
 
 ```csharp
 engine.AddCondition<string>("isString", IsString);
