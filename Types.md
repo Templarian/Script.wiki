@@ -33,6 +33,14 @@ Booleans are represented as a `true` or `false`.
 bool foo = true
 ```
 
+### Object (`object`)
+
+Objects represent a simple key value pair where the value can be any data type.
+
+```
+object foo = {hello: 'world'}
+object foo = {hello: ['world', '!']}
+```
 ### List (`List<Type>`)
 
 Lists are represented as `type[]` and start with an index of 0. All values contained must be of the same data type. 
